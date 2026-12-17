@@ -1,206 +1,206 @@
 [
     {
         "name": "AL",
-        "value": "76.44"
+        "value": "74.13"
     },
     {
         "name": "AK",
-        "value": "161.58"
+        "value": "35.79"
     },
     {
         "name": "AZ",
-        "value": "92.03"
+        "value": "12.30"
     },
     {
         "name": "AR",
-        "value": "30.50"
+        "value": "-19.40"
     },
     {
         "name": "CA",
-        "value": "313.21"
+        "value": "80.27"
     },
     {
         "name": "CO",
-        "value": "203.39"
+        "value": "27.00"
     },
     {
         "name": "CT",
-        "value": "60.96"
+        "value": "36.52"
     },
     {
         "name": "DE",
-        "value": "94.86"
+        "value": "-69.43"
     },
     {
         "name": "DC",
-        "value": "133.83"
+        "value": "-41.08"
     },
     {
         "name": "FL",
-        "value": "114.78"
+        "value": "26.19"
     },
     {
         "name": "GA",
-        "value": "87.34"
+        "value": "13.65"
     },
     {
         "name": "HI",
-        "value": "398.58"
+        "value": "-44.34"
     },
     {
         "name": "ID",
-        "value": "194.52"
+        "value": "93.20"
     },
     {
         "name": "IL",
-        "value": "247.01"
+        "value": "30.20"
     },
     {
         "name": "IN",
-        "value": "126.71"
+        "value": "-16.29"
     },
     {
         "name": "IA",
-        "value": "17.29"
+        "value": "-2.67"
     },
     {
         "name": "KS",
-        "value": "85.23"
+        "value": "-2.93"
     },
     {
         "name": "KY",
-        "value": "148.10"
+        "value": "23.58"
     },
     {
         "name": "LA",
-        "value": "184.09"
+        "value": "-14.00"
     },
     {
         "name": "ME",
-        "value": "295.95"
+        "value": "-6.52"
     },
     {
         "name": "MD",
-        "value": "401.37"
+        "value": "-20.69"
     },
     {
         "name": "MA",
-        "value": "56.64"
+        "value": "-5.47"
     },
     {
         "name": "MI",
-        "value": "177.16"
+        "value": "24.81"
     },
     {
         "name": "MN",
-        "value": "111.64"
+        "value": "32.48"
     },
     {
         "name": "MS",
-        "value": "327.45"
+        "value": "-20.97"
     },
     {
         "name": "MO",
-        "value": "117.50"
+        "value": "18.22"
     },
     {
         "name": "MT",
-        "value": "262.57"
+        "value": "26.12"
     },
     {
         "name": "NE",
-        "value": "356.23"
+        "value": "-5.15"
     },
     {
         "name": "NV",
-        "value": "93.29"
+        "value": "-3.71"
     },
     {
         "name": "NH",
-        "value": "217.66"
+        "value": "-51.05"
     },
     {
         "name": "NJ",
-        "value": "254.96"
+        "value": "32.33"
     },
     {
         "name": "NM",
-        "value": "62.35"
+        "value": "84.66"
     },
     {
         "name": "NY",
-        "value": "186.30"
+        "value": "14.27"
     },
     {
         "name": "NC",
-        "value": "121.54"
+        "value": "5.38"
     },
     {
         "name": "ND",
-        "value": "483.61"
+        "value": "127.03"
     },
     {
         "name": "OH",
-        "value": "95.77"
+        "value": "-1.61"
     },
     {
         "name": "OK",
-        "value": "39.18"
+        "value": "16.33"
     },
     {
         "name": "OR",
-        "value": "71.88"
+        "value": "-14.55"
     },
     {
         "name": "PA",
-        "value": "127.84"
+        "value": "38.03"
     },
     {
         "name": "RI",
-        "value": "924.62"
+        "value": "74.08"
     },
     {
         "name": "SC",
-        "value": "128.24"
+        "value": "-2.67"
     },
     {
         "name": "SD",
-        "value": "71.63"
+        "value": "65.41"
     },
     {
         "name": "TN",
-        "value": "139.98"
+        "value": "3.78"
     },
     {
         "name": "TX",
-        "value": "117.87"
+        "value": "-16.40"
     },
     {
         "name": "UT",
-        "value": "133.17"
+        "value": "54.61"
     },
     {
         "name": "VT",
-        "value": "1620.66"
+        "value": "49.05"
     },
     {
         "name": "VA",
-        "value": "264.69"
+        "value": "8.34"
     },
     {
         "name": "WA",
-        "value": "118.00"
+        "value": "-17.09"
     },
     {
         "name": "WV",
-        "value": "336.72"
+        "value": "1.95"
     },
     {
         "name": "WI",
-        "value": "-15.25"
+        "value": "11.80"
     },
     {
         "name": "WY",
-        "value": "47.91"
+        "value": "146.01"
     }
 ]

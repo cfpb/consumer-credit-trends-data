@@ -1,45 +1,45 @@
 {
-    "date_published": "2026-11-09",
+    "date_published": "2026-12-16",
     "markets": [
         {
-            "data_month": "2026-04-01",
-            "inquiry_month": "2026-08-01",
-            "inquiry_yoy_change": "3.9% decrease",
+            "data_month": "2026-05-01",
+            "inquiry_month": "2026-09-01",
+            "inquiry_yoy_change": "4.9% decrease",
             "market_key": "AUT",
             "num_originations": "2.3 million",
-            "tightness_month": "2026-06-01",
-            "tightness_yoy_change": "0.5% decrease",
-            "value_originations": "$73.7 billion",
-            "year_over_year_change": "0.7% decrease"
+            "tightness_month": "2026-07-01",
+            "tightness_yoy_change": "1.7% decrease",
+            "value_originations": "$74.0 billion",
+            "year_over_year_change": "1.0% increase"
         },
         {
-            "data_month": "2026-04-01",
-            "inquiry_month": "2026-08-01",
-            "inquiry_yoy_change": "24.0% decrease",
+            "data_month": "2026-05-01",
+            "inquiry_month": "2026-09-01",
+            "inquiry_yoy_change": "27.5% decrease",
             "market_key": "CRC",
-            "num_originations": "8.1 million",
-            "tightness_month": "2026-06-01",
-            "tightness_yoy_change": "1.5% decrease",
-            "value_originations": "$45.5 billion",
-            "year_over_year_change": "8.2% increase"
+            "num_originations": "8.7 million",
+            "tightness_month": "2026-07-01",
+            "tightness_yoy_change": "0.0% increase",
+            "value_originations": "$48.8 billion",
+            "year_over_year_change": "13.5% increase"
         },
         {
-            "data_month": "2026-04-01",
-            "inquiry_month": "2026-08-01",
-            "inquiry_yoy_change": "7.5% decrease",
+            "data_month": "2026-05-01",
+            "inquiry_month": "2026-09-01",
+            "inquiry_yoy_change": "23.4% decrease",
             "market_key": "MTG",
-            "num_originations": "480,933",
-            "tightness_month": "2026-05-01",
-            "tightness_yoy_change": "11.3% increase",
-            "value_originations": "$189.0 billion",
-            "year_over_year_change": "13.2% increase"
+            "num_originations": "472,297",
+            "tightness_month": "2026-06-01",
+            "tightness_yoy_change": "7.4% increase",
+            "value_originations": "$183.5 billion",
+            "year_over_year_change": "7.7% increase"
         },
         {
-            "data_month": "2026-04-01",
+            "data_month": "2026-05-01",
             "market_key": "STU",
-            "num_originations": "999,544",
-            "value_originations": "$11.3 billion",
-            "year_over_year_change": "94.4% increase"
+            "num_originations": "1.1 million",
+            "value_originations": "$11.4 billion",
+            "year_over_year_change": "31.3% increase"
         }
     ]
 }

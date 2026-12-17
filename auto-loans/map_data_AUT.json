@@ -1,206 +1,206 @@
 [
     {
         "name": "AL",
-        "value": "8.07"
+        "value": "-7.95"
     },
     {
         "name": "AK",
-        "value": "-0.93"
+        "value": "-7.33"
     },
     {
         "name": "AZ",
-        "value": "5.18"
+        "value": "7.12"
     },
     {
         "name": "AR",
-        "value": "2.56"
+        "value": "-7.21"
     },
     {
         "name": "CA",
-        "value": "1.69"
+        "value": "8.18"
     },
     {
         "name": "CO",
-        "value": "2.28"
+        "value": "7.32"
     },
     {
         "name": "CT",
-        "value": "-7.40"
+        "value": "15.55"
     },
     {
         "name": "DE",
-        "value": "-2.44"
+        "value": "3.52"
     },
     {
         "name": "DC",
-        "value": "-14.37"
+        "value": "0.68"
     },
     {
         "name": "FL",
-        "value": "0.42"
+        "value": "8.68"
     },
     {
         "name": "GA",
-        "value": "-2.09"
+        "value": "-5.76"
     },
     {
         "name": "HI",
-        "value": "14.57"
+        "value": "28.28"
     },
     {
         "name": "ID",
-        "value": "6.58"
+        "value": "1.10"
     },
     {
         "name": "IL",
-        "value": "6.30"
+        "value": "10.49"
     },
     {
         "name": "IN",
-        "value": "7.51"
+        "value": "12.22"
     },
     {
         "name": "IA",
-        "value": "14.53"
+        "value": "12.25"
     },
     {
         "name": "KS",
-        "value": "5.87"
+        "value": "3.80"
     },
     {
         "name": "KY",
-        "value": "8.14"
+        "value": "-8.17"
     },
     {
         "name": "LA",
-        "value": "-0.29"
+        "value": "-0.93"
     },
     {
         "name": "ME",
-        "value": "-7.16"
+        "value": "12.79"
     },
     {
         "name": "MD",
-        "value": "7.41"
+        "value": "3.50"
     },
     {
         "name": "MA",
-        "value": "4.39"
+        "value": "13.84"
     },
     {
         "name": "MI",
-        "value": "3.21"
+        "value": "2.25"
     },
     {
         "name": "MN",
-        "value": "-12.14"
+        "value": "13.78"
     },
     {
         "name": "MS",
-        "value": "15.10"
+        "value": "11.13"
     },
     {
         "name": "MO",
-        "value": "4.70"
+        "value": "24.25"
     },
     {
         "name": "MT",
-        "value": "18.46"
+        "value": "15.79"
     },
     {
         "name": "NE",
-        "value": "-4.41"
-    },
-    {
-        "name": "NV",
-        "value": "6.00"
-    },
-    {
-        "name": "NH",
-        "value": "5.50"
-    },
-    {
-        "name": "NJ",
-        "value": "9.58"
-    },
-    {
-        "name": "NM",
-        "value": "11.56"
-    },
-    {
-        "name": "NY",
-        "value": "3.95"
-    },
-    {
-        "name": "NC",
-        "value": "10.29"
-    },
-    {
-        "name": "ND",
-        "value": "-16.05"
-    },
-    {
-        "name": "OH",
-        "value": "8.30"
-    },
-    {
-        "name": "OK",
-        "value": "-11.35"
-    },
-    {
-        "name": "OR",
-        "value": "-3.49"
-    },
-    {
-        "name": "PA",
-        "value": "2.51"
-    },
-    {
-        "name": "RI",
-        "value": "29.13"
-    },
-    {
-        "name": "SC",
-        "value": "9.87"
-    },
-    {
-        "name": "SD",
-        "value": "17.24"
-    },
-    {
-        "name": "TN",
-        "value": "4.88"
-    },
-    {
-        "name": "TX",
-        "value": "-0.16"
-    },
-    {
-        "name": "UT",
-        "value": "-11.94"
-    },
-    {
-        "name": "VT",
-        "value": "4.70"
-    },
-    {
-        "name": "VA",
         "value": "2.24"
     },
     {
+        "name": "NV",
+        "value": "13.55"
+    },
+    {
+        "name": "NH",
+        "value": "7.49"
+    },
+    {
+        "name": "NJ",
+        "value": "5.42"
+    },
+    {
+        "name": "NM",
+        "value": "-6.05"
+    },
+    {
+        "name": "NY",
+        "value": "11.00"
+    },
+    {
+        "name": "NC",
+        "value": "-2.94"
+    },
+    {
+        "name": "ND",
+        "value": "-1.47"
+    },
+    {
+        "name": "OH",
+        "value": "-0.64"
+    },
+    {
+        "name": "OK",
+        "value": "1.81"
+    },
+    {
+        "name": "OR",
+        "value": "-2.38"
+    },
+    {
+        "name": "PA",
+        "value": "4.50"
+    },
+    {
+        "name": "RI",
+        "value": "-3.71"
+    },
+    {
+        "name": "SC",
+        "value": "10.70"
+    },
+    {
+        "name": "SD",
+        "value": "5.76"
+    },
+    {
+        "name": "TN",
+        "value": "-0.89"
+    },
+    {
+        "name": "TX",
+        "value": "4.12"
+    },
+    {
+        "name": "UT",
+        "value": "12.05"
+    },
+    {
+        "name": "VT",
+        "value": "10.10"
+    },
+    {
+        "name": "VA",
+        "value": "11.83"
+    },
+    {
         "name": "WA",
-        "value": "0.78"
+        "value": "2.50"
     },
     {
         "name": "WV",
-        "value": "10.36"
+        "value": "27.53"
     },
     {
         "name": "WI",
-        "value": "-1.41"
+        "value": "0.17"
     },
     {
         "name": "WY",
-        "value": "3.27"
+        "value": "-28.42"
     }
 ]
